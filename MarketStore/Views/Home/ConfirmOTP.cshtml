@@ -1,0 +1,38 @@
+﻿@{
+    Layout = "_LayoutAuth";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Reset Password</title>
+    <link rel="stylesheet" href="~/userassets/resetformat.css">
+    <link rel="stylesheet" href="~/userassets/mainstyle.css">
+</head>
+<body>
+    <!-- THE FIRST SECTION-->
+    <section class="hero with-pattern py-5 bg-light">
+        <div class="container-contact1">
+            <div class="contact1-pic js-tilt" data-tilt>
+                <img src="~/userassets/resetPass.jpg" alt="rocket_contact">
+            </div>
+            <form class="contact1-form validate-form" action="ConfirmOTP" method="post">
+                <span class="contact1-form-title">
+                    Confirm OTP Code
+                </span>
+                <div class="wrap-input1 validate-input" data-validate="Code is required">
+                    <input class="input1" type="text" maxlength="6" name="otp" placeholder="OTP Code">
+                    <span class="shadow-input1"></span>
+                </div>
+                
+                <div class="container-contact1-form-btn">
+                    <input value="Confirm Otp" type="submit" class="btn btn-block btn-outline-success" />
+
+
+                </div>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
